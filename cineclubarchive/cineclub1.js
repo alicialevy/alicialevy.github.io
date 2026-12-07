@@ -53,6 +53,7 @@ function renderFilm(film) {
     html += '<div class=\"wrapper\">';
     html += '<div class=\"film-name\">';
     html +=  film[id_film_name] ; 
+    html += '</div>' ;
     if (film[id_alt_title] != ''){
         html += '<div class =\"alttitle\">';
         html += film[id_alt_title];
